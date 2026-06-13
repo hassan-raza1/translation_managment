@@ -1,7 +1,3 @@
-Here is the complete, detailed `README.md` file. It includes the full setup guide, architectural highlights, detailed API payloads and responses, the Swagger link, and the specific Postman warning for the export endpoint.
-
-You can copy this entire block and paste it directly into your `README.md` file.
-
 ```markdown
 # Translation Management API
 
